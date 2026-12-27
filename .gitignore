@@ -1,0 +1,9 @@
+/target/
+/grammars/
+/extension.wasm
+/.local/
+/docs/
+.DS_Store
+.ruff_cache
+
+/.venv/

@@ -1,0 +1,16 @@
+id = "cooklang-next"
+name = "Cooklang Next"
+description = "Cooklang recipes and menus with optional CookCLI language support"
+version = "0.1.0"
+schema_version = 1
+authors = ["Bjørn Arild Mæland"]
+repository = "https://github.com/bmaland/zed-cooklang-next"
+
+[grammars.cooklang]
+repository = "https://github.com/cooklang/tree-sitter-cooklang"
+rev = "e156545d31b807ebd765f60f17eab968c94e2964"
+
+[language_servers.cooklang]
+name = "CookCLI"
+languages = ["Cooklang"]
+language_ids = { Cooklang = "cooklang" }
